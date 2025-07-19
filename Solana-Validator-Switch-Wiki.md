@@ -1,5 +1,3 @@
-# Solana Validator Switch Wiki
-
 Ultra-fast validator switching tool for Solana validators.
 
 ## Features
